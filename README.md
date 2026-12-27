@@ -4,6 +4,10 @@ Turns a clinical note, symptoms, diagnosis and lab findings into a draft Assessm
 
 > Student/portfolio project, not a medical device. Do not use it for real patient care.
 
+![Review page: each problem is shown with the quotes that support it, next to the original note](docs/review-page.jpg)
+
+*A made-up patient. Selecting a quote highlights it in the note.*
+
 ## How it works
 
 1. **Identifiers are removed** from the text by pattern. This lowers risk but does not guarantee anonymity.
