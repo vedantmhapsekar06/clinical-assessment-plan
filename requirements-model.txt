@@ -1,0 +1,5 @@
+# Needed only to run the trained BioGPT adapter on this computer (about 1.5 GB of weights download once).
+torch>=2.6
+transformers>=4.50
+peft>=0.15
+sacremoses>=0.1

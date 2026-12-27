@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "clinic", "runtimeExecutable": "python", "runtimeArgs": ["-m", "uvicorn", "clinic.server:app", "--port", "8090"], "port": 8090}
+  ]
+}
